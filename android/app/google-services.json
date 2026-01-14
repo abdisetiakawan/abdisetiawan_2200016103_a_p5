@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "77529696118",
+    "project_id": "abdisetiawanuts",
+    "storage_bucket": "abdisetiawanuts.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77529696118:android:4ba0f79e6deb45c12bdc57",
+        "android_client_info": {
+          "package_name": "com.example.abdisetiawan_2200016103_a_p5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxYNUlLnXgNrd6rfe3G1O1DuNVpEdzPs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:77529696118:android:be8132d8d0556b9b2bdc57",
+        "android_client_info": {
+          "package_name": "com.example.abdisetiawan_2200016103_uts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxYNUlLnXgNrd6rfe3G1O1DuNVpEdzPs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
